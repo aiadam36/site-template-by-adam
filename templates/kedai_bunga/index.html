@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Thoughtfully arranged flowers for life's most beautiful moments, made with love and delivered with care.">
+  <title>Bloom &amp; Petal | Flower Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Bloom and Petal home">Bloom &amp; Petal.</a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#story">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="cart" type="button" data-cart-button>Bag (<span id="count" aria-live="polite">0</span>)</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">A little beauty in every bloom</p>
+        <h1 id="hero-title">Flowers that speak from the heart.</h1>
+        <p>Thoughtfully arranged flowers for life's most beautiful moments. Made with love, delivered with care.</p>
+        <a href="#shop" class="btn">Explore collection</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="categories-title">
+      <div class="section-head">
+        <h2 id="categories-title">Find Your Perfect Bloom</h2>
+        <p>Every flower tells a different story.</p>
+      </div>
+      <div class="categories">
+        <button class="category" type="button" data-category="Roses" aria-label="Shop romantic roses">
+          <img src="https://images.unsplash.com/photo-1548094990-c16ca90f1f0d?w=600" alt="A bouquet of romantic roses">
+          <span>Romantic Roses</span>
+        </button>
+        <button class="category" type="button" data-category="Tulips" aria-label="Shop pretty tulips">
+          <img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?w=600" alt="Colorful tulips">
+          <span>Pretty Tulips</span>
+        </button>
+        <button class="category" type="button" data-category="Mixed" aria-label="Shop mixed bouquets">
+          <img src="https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=600" alt="A mixed flower bouquet">
+          <span>Mixed Bouquets</span>
+        </button>
+        <button class="category" type="button" data-category="Premium" aria-label="Shop the luxury collection">
+          <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?w=600" alt="A premium floral arrangement">
+          <span>Luxury Collection</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="products" id="shop" aria-labelledby="products-title">
+      <div class="section-head">
+        <h2 id="products-title">Our Flower Collection</h2>
+        <p>Handpicked blooms, beautifully arranged just for you.</p>
+      </div>
+      <div class="filters" aria-label="Filter flowers">
+        <button class="active" type="button" data-filter="All" aria-pressed="true">All Flowers</button>
+        <button type="button" data-filter="Roses" aria-pressed="false">Roses</button>
+        <button type="button" data-filter="Tulips" aria-pressed="false">Tulips</button>
+        <button type="button" data-filter="Mixed" aria-pressed="false">Mixed</button>
+        <button type="button" data-filter="Premium" aria-pressed="false">Premium</button>
+      </div>
+      <div class="grid" id="products" aria-live="polite"></div>
+    </section>
+
+    <section id="story" aria-labelledby="story-title">
+      <div class="story">
+        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=900" alt="Beautiful floral arrangement">
+        <div>
+          <p class="eyebrow accent-text">Our little story</p>
+          <h2 id="story-title">Made with love, delivered with joy.</h2>
+          <p>At Bloom &amp; Petal, we believe flowers have the power to make ordinary moments extraordinary. Every bouquet is thoughtfully designed using beautiful seasonal blooms and a whole lot of love.</p>
+          <p>Whether it's a birthday, anniversary, celebration, or simply a reminder that someone matters, we're here to make every moment bloom.</p>
+          <a href="#contact" class="btn">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote" aria-label="A little love note">
+      <p class="eyebrow accent-text">A little love note</p>
+      <blockquote>“Happiness held is the seed; happiness shared is the flower.”</blockquote>
+      <p class="quote-credit">— Henry Van Dyke</p>
+    </section>
+
+    <section class="newsletter" id="contact" aria-labelledby="newsletter-title">
+      <div class="section-head">
+        <h2 id="newsletter-title">Stay in Bloom</h2>
+        <p>Join our little flower community for seasonal inspiration and special offers.</p>
+      </div>
+      <form data-newsletter-form>
+        <label class="visually-hidden" for="newsletter-email">Your email address</label>
+        <input id="newsletter-email" name="email" type="email" placeholder="Your email address" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><a class="logo footer-logo" href="#home">Bloom &amp; Petal.</a><p>Making life's moments bloom beautifully.</p></div>
+    <div><strong>Explore</strong><p><a href="#shop">Shop Flowers</a><br><a href="#story">Our Story</a><br>Delivery Information</p></div>
+    <div><strong>Contact Us</strong><p><a href="mailto:hello@bloomandpetal.example">hello@bloomandpetal.example</a><br><a href="tel:+60123456789">+60 12-345 6789</a><br>Kuala Lumpur, Malaysia</p></div>
+    <div><strong>Opening Hours</strong><p>Monday – Saturday<br>9:00 AM – 7:00 PM</p></div>
+  </footer>
+</body>
+</html>
