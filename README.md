@@ -13,6 +13,7 @@ List of available templates:
 | NovaFix       | Phone repair shop site | `phone_repair_shop` |
 | Bloom & Petal | Flower shop site       | `kedai_bunga`       |
 | Serene Escape | Vacation resort site   | `resort_percutian`  |
+| Rasa Mamak    | Mamak restaurant site  | `kedai_mamak`       |
 
 ## License
 
