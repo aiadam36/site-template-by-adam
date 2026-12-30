@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rasa Mamak — A Taste of Togetherness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="announcement">GOOD FOOD. GOOD COMPANY. <b>THAT'S THE MAMAK WAY.</b> &nbsp; · &nbsp; OPEN DAILY</div>
+<header>
+<nav class="wrap">
+<a class="brand" href="#home">
+<span class="brandmark">✦</span>
+<span>RASA MAMAK<small>THE EVERYDAY LEGEND</small>
+</span>
+</a>
+<div class="navlinks">
+<a href="#menu">Our menu</a>
+<a href="#story">Our story</a>
+<a href="#reviews">Reviews</a>
+<a href="#visit">Find us</a>
+</div>
+<div class="navright">
+<a class="pill" href="#visit">Visit us</a>
+<button class="pill dark" id="showCart">Your order <span class="cartcount" id="count">0</span>
+</button>
+</div>
+</nav>
+</header>
+<main id="home">
+<section class="hero">
+<div class="wrap heroGrid">
+<div class="heroCopy">
+<div class="eyebrow">A little taste of Malaysia</div>
+<h1>Big flavour.<br>Warm hearts.<br>
+<span class="accent">Mamak magic.</span>
+</h1>
+<p>From the first stretch of roti canai to that last sip of teh tarik, there's always something delicious happening at our table.</p>
+<div class="actions">
+<a class="btn" href="#menu">Explore the menu ↗</a>
+<a class="btn secondary" href="#story">Get to know us</a>
+</div>
+<div class="heroMeta">
+<div>
+<strong>Made fresh</strong>Every single day</div>
+<div>
+<strong>Local favourites</strong>Made with love</div>
+<div>
+<strong>All are welcome</strong>Any time, any day</div>
+</div>
+</div>
+<div class="heroVisual">
+<div class="heroPhoto">
+<img src="https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=1100&q=85" alt="A colourful spread of Malaysian food">
+</div>
+<div class="roundNote">FRESH OFF<br>THE TAWA<br>✦ DAILY</div>
+<div class="photoLabel">Your table is waiting<span>Come hungry. Leave happy.</span>
+</div>
+</div>
+</div>
+</section>
+<section class="section white" id="menu">
+<div class="wrap">
+<div class="sectionHead">
+<div>
+<div class="eyebrow">Straight from our kitchen</div>
+<h2>Crave it. Love it.<br>Order it again.</h2>
+</div>
+<p>Comfort food, made the way you remember. Explore a few customer favourites from our menu.</p>
+</div>
+<div class="filters">
+<button class="filter active" type="button" data-filter="all">All favourites</button>
+<button class="filter" type="button" data-filter="mains">Mains</button>
+<button class="filter" type="button" data-filter="roti">Roti & bites</button>
+<button class="filter" type="button" data-filter="drinks">Drinks</button>
+</div>
+<div class="menuGrid" id="menuGrid">
+<article class="dish" data-category="roti">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80" alt="Golden flaky flatbread">
+<span class="tag">Crowd favourite</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Roti Canai</h3>
+<span class="price">RM 2.20</span>
+</div>
+<p>Golden, flaky layers with dhal and curry for dipping.</p>
+<button class="add" type="button" data-item="Roti Canai" data-price="2.2">＋ Add to order</button>
+</div>
+</article>
+<article class="dish" data-category="mains">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="Fragrant fried rice">
+<span class="tag">Wok favourite</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Nasi Goreng Kampung</h3>
+<span class="price">RM 9.90</span>
+</div>
+<p>Wok-fried rice with village-style aromatics and a sunny egg.</p>
+<button class="add" type="button" data-item="Nasi Goreng Kampung" data-price="9.9">＋ Add to order</button>
+</div>
+</article>
+<article class="dish" data-category="drinks">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=700&q=80" alt="A glass of milk tea">
+<span class="tag">Teh tarik time</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Teh Tarik</h3>
+<span class="price">RM 3.00</span>
+</div>
+<p>Rich, creamy pulled tea with that signature frothy top.</p>
+<button class="add" type="button" data-item="Teh Tarik" data-price="3">＋ Add to order</button>
+</div>
+</article>
+<article class="dish" data-category="mains">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=700&q=80" alt="A bowl of curry">
+<span class="tag">Rich & hearty</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Banana Leaf Rice</h3>
+<span class="price">RM 12.90</span>
+</div>
+<p>Rice, comforting vegetable sides, pickles and a choice of curry.</p>
+<button class="add" type="button" data-item="Banana Leaf Rice" data-price="12.9">＋ Add to order</button>
+</div>
+</article>
+<article class="dish" data-category="roti">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80" alt="Indian savoury snack">
+<span class="tag">Perfect to share</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Murtabak</h3>
+<span class="price">RM 8.50</span>
+</div>
+<p>Savoury stuffed flatbread, pan-fried until beautifully crisp.</p>
+<button class="add" type="button" data-item="Murtabak" data-price="8.5">＋ Add to order</button>
+</div>
+</article>
+<article class="dish" data-category="drinks">
+<div class="dishImg">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=80" alt="Refreshing iced drink">
+<span class="tag">Cool & refreshing</span>
+</div>
+<div class="dishBody">
+<div class="dishTop">
+<h3>Limau Ais</h3>
+<span class="price">RM 3.50</span>
+</div>
+<p>Fresh lime, ice and a refreshing sweet-sour kick.</p>
+<button class="add" type="button" data-item="Limau Ais" data-price="3.5">＋ Add to order</button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="story">
+<div class="wrap storyGrid">
+<div class="storyImg">
+<img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1000&q=85" alt="Food being prepared fresh in a kitchen">
+</div>
+<div class="storyText">
+<div class="eyebrow">More than a meal</div>
+<h2>A familiar place<br>for every kind of day.</h2>
+<p>A kedai mamak is more than a place to eat. It's where friends catch up, families gather, big matches bring everyone together, and a simple teh tarik can turn into hours of conversation.</p>
+<p>At Rasa Mamak, we celebrate that spirit with generous flavours, freshly prepared favourites and a seat for everyone.</p>
+<div class="values">
+<div class="value">
+<b>✦ Freshly prepared</b>
+<span>Made with care, served with pride.</span>
+</div>
+<div class="value">
+<b>✦ Always welcoming</b>
+<span>A friendly stop, morning to night.</span>
+</div>
+<div class="value">
+<b>✦ Local at heart</b>
+<span>Inspired by Malaysian food culture.</span>
+</div>
+<div class="value">
+<b>✦ Made to share</b>
+<span>Good food tastes better together.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="featureBand">
+<div class="wrap featureInner">
+<div>
+<h2>Good food. Great company.</h2>
+<p>Bring your people. We'll take care of the flavour.</p>
+</div>
+<a class="btn" href="#visit">Plan your visit ↗</a>
+</div>
+</section>
+<section class="section white" id="reviews">
+<div class="wrap">
+<div class="sectionHead">
+<div>
+<div class="eyebrow">Kind words, full hearts</div>
+<h2>Don't just take<br>our word for it.</h2>
+</div>
+<p>A few fictional sample testimonials for this website concept. Replace these with real customer reviews before launch.</p>
+</div>
+<div class="reviews">
+<article class="review">
+<div class="stars">★★★★★</div>
+<p>“The roti is beautifully flaky and the teh tarik is just right. A lovely spot to catch up.”</p>
+<small>— AINA · SAMPLE REVIEW</small>
+</article>
+<article class="review">
+<div class="stars">★★★★★</div>
+<p>“Comfort food, friendly service and a menu with something for everyone.”</p>
+<small>— DANIEL · SAMPLE REVIEW</small>
+</article>
+<article class="review">
+<div class="stars">★★★★★</div>
+<p>“The kind of place where one quick meal turns into a long, happy evening.”</p>
+<small>— FARAH · SAMPLE REVIEW</small>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="visit">
+<div class="wrap">
+<div class="sectionHead">
+<div>
+<div class="eyebrow">Come on over</div>
+<h2>Your seat is<br>waiting.</h2>
+</div>
+<p>Swap the sample details below with your customer's actual address, opening hours and contact information.</p>
+</div>
+<div class="visitGrid">
+<div class="visitCard">
+<h3>Find your way to us</h3>
+<div class="info">
+<i>⌖</i>
+<div>
+<b>Our location</b>
+<span>123 Jalan Rasa, Petaling Jaya, Selangor</span>
+</div>
+</div>
+<div class="info">
+<i>◷</i>
+<div>
+<b>Opening hours</b>
+<span>Daily · 7:00 AM – 12:00 AM</span>
+</div>
+</div>
+<div class="info">
+<i>☎</i>
+<div>
+<b>Give us a call</b>
+<span>+60 12-345 6789 (demo number)</span>
+</div>
+</div>
+<div class="info">
+<i>✉</i>
+<div>
+<b>Say hello</b>
+<span>hello@rasamamak.example</span>
+</div>
+</div>
+<a class="btn directionsLink" href="https://www.google.com/maps/search/?api=1&query=Petaling+Jaya+Selangor" target="_blank" rel="noopener">Get directions ↗</a>
+</div>
+<div class="mapMock">
+<div class="mapPin">
+<span>✦</span>
+</div>
+<div class="mapCaption">RASA MAMAK · PETALING JAYA (DEMO)</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap footerRow">
+<div>
+<a class="brand" href="#home">
+<span class="brandmark">✦</span>
+<span>RASA MAMAK<small class="footerBrandCaption">THE EVERYDAY LEGEND</small>
+</span>
+</a>
+<p>Big flavour. Warm hearts. Mamak magic.</p>
+</div>
+<div class="footerLinks">
+<a href="#menu">Menu</a>
+<a href="#story">Our story</a>
+<a href="#visit">Contact</a>
+</div>
+<p>© 2026 Rasa Mamak · Demo concept</p>
+</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite">Added to your order</div>
+<script src="js/script.js" defer>
+</script>
+</body>
+</html>
