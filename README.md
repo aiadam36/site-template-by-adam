@@ -12,6 +12,7 @@ List of available templates:
 |---------------|------------------------|---------------------|
 | NovaFix       | Phone repair shop site | `phone_repair_shop` |
 | Bloom & Petal | Flower shop site       | `kedai_bunga`       |
+| Serene Escape | Vacation resort site   | `resort_percutian`  |
 
 ## License
 
