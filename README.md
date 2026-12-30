@@ -8,9 +8,10 @@ Everything is under `templates/` folder
 
 List of available templates:
 
-| Name    | Description            | Folder              |
-|---------|------------------------|---------------------|
-| NovaFix | Phone repair shop site | `phone_repair_shop` |
+| Name          | Description            | Folder              |
+|---------------|------------------------|---------------------|
+| NovaFix       | Phone repair shop site | `phone_repair_shop` |
+| Bloom & Petal | Flower shop site       | `kedai_bunga`       |
 
 ## License
 
