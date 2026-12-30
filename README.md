@@ -4,6 +4,8 @@ All website templates collection that I made
 
 ## Collection
 
+Everything is under `templates/` folder
+
 List of available templates:
 
 | Name    | Description            | Folder              |
