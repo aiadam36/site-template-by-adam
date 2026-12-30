@@ -1,0 +1,281 @@
+:root {
+  color: #263c39;
+  font-family: Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+  --green: #176b60;
+  --deep-green: #153f39;
+  --gold: #d5a75b;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+.site-header {
+  background: #fff;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 22px 8%;
+}
+
+.logo {
+  color: var(--green);
+  font-size: 23px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navigation-links {
+  display: flex;
+  gap: 22px;
+}
+
+.navigation-links a {
+  color: #34514b;
+  text-decoration: none;
+}
+
+.navigation a:hover,
+.navigation a:focus-visible {
+  color: var(--green);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hero {
+  display: flex;
+  min-height: 570px;
+  align-items: center;
+  padding: 70px 9%;
+  color: #fff;
+  background: linear-gradient(90deg, #102d2bbb, transparent),
+    url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1800") center / cover;
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.hero h1 {
+  max-width: 650px;
+  margin-bottom: 20px;
+  font-size: 55px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 27px;
+  border: 0;
+  border-radius: 5px;
+  background: var(--gold);
+  color: #fff;
+  font: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover,
+.button:focus-visible {
+  background: #bd8d41;
+}
+
+.section {
+  padding: 75px 9%;
+}
+
+.section-heading {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.section-heading h2,
+.booking h2 {
+  margin-bottom: 12px;
+  font-size: 34px;
+}
+
+.package-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.package-card {
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 22px #00000012;
+}
+
+.package-card img {
+  display: block;
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 23px;
+}
+
+.card-content h3 {
+  margin-bottom: 12px;
+}
+
+.package-type,
+.features {
+  color: #65716d;
+  line-height: 1.6;
+}
+
+.features {
+  margin: 12px 0 0;
+  padding-left: 20px;
+}
+
+.price {
+  margin-top: 15px;
+  color: #168071;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.price span {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.about {
+  background: #eff6f2;
+  text-align: center;
+}
+
+.about-copy {
+  max-width: 700px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.booking {
+  background: var(--deep-green);
+  color: #fff;
+}
+
+.booking h2 {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.booking-form {
+  display: grid;
+  max-width: 650px;
+  margin: auto;
+  gap: 10px 14px;
+}
+
+.booking-form label {
+  margin-top: 5px;
+}
+
+.booking-form label span {
+  color: #d1ddd9;
+  font-size: 0.9em;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #fff;
+  color: #263c39;
+  font: inherit;
+}
+
+.booking-form textarea {
+  resize: vertical;
+}
+
+.booking-form .button {
+  justify-self: start;
+}
+
+.site-footer {
+  padding: 35px;
+  background: #102d29;
+  color: #fff;
+  text-align: center;
+}
+
+.site-footer h2 {
+  margin-bottom: 8px;
+  font-size: 1.17em;
+}
+
+.site-footer p + p {
+  margin-top: 8px;
+}
+
+:focus-visible {
+  outline: 3px solid #e6ba70;
+  outline-offset: 3px;
+}
+
+@media (max-width: 750px) {
+  .navigation {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navigation-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+  }
+
+  .navigation-links a {
+    font-size: 13px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .package-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 55px 6%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    scroll-behavior: auto;
+  }
+}

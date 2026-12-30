@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Find your perfect escape with Serene Escape Resort's romantic, family, and luxury holiday packages.">
+    <title>Serene Escape Resort</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="logo" href="#home">SERENE ESCAPE</a>
+        <div class="navigation-links">
+          <a href="#home">Home</a>
+          <a href="#packages">Packages</a>
+          <a href="#about">About</a>
+          <a href="#booking">Book Now</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <h1 id="hero-title">Escape The Ordinary. Embrace Paradise.</h1>
+          <p>Experience unforgettable holidays with our exclusive resort packages, luxurious accommodation and amazing activities.</p>
+          <a href="#packages" class="button">Explore Packages</a>
+        </div>
+      </section>
+
+      <section class="packages section" id="packages" aria-labelledby="packages-title">
+        <div class="section-heading">
+          <h2 id="packages-title">Our Holiday Packages</h2>
+          <p>Find your perfect escape with our exclusive resort experiences.</p>
+        </div>
+        <div class="package-grid">
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700" alt="Resort pool surrounded by tropical greenery" loading="lazy">
+            <div class="card-content">
+              <h3>Romantic Escape</h3>
+              <p class="package-type">2 Days 1 Night · Couple Package</p>
+              <ul class="features">
+                <li>Romantic room decoration</li>
+                <li>Candlelight dinner</li>
+                <li>Daily breakfast</li>
+              </ul>
+              <p class="price">RM 899 <span>/ couple</span></p>
+              <a href="#booking" class="button">Book Package</a>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=700" alt="Aerial view of a tropical resort swimming pool" loading="lazy">
+            <div class="card-content">
+              <h3>Family Paradise</h3>
+              <p class="package-type">3 Days 2 Nights · Family Package</p>
+              <ul class="features">
+                <li>Family room accommodation</li>
+                <li>Swimming pool access</li>
+                <li>Breakfast for family</li>
+                <li>Kids activities</li>
+              </ul>
+              <p class="price">RM 1,499 <span>/ family</span></p>
+              <a href="#booking" class="button">Book Package</a>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=700" alt="Tropical beach beside clear blue water" loading="lazy">
+            <div class="card-content">
+              <h3>Luxury Getaway</h3>
+              <p class="package-type">3 Days 2 Nights · Premium Package</p>
+              <ul class="features">
+                <li>Private pool villa</li>
+                <li>Welcome refreshments</li>
+                <li>Spa experience</li>
+                <li>Premium dining</li>
+              </ul>
+              <p class="price">RM 1,999 <span>/ couple</span></p>
+              <a href="#booking" class="button">Book Package</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">Discover Your Paradise</h2>
+        </div>
+        <p class="about-copy">Welcome to Serene Escape Resort, where luxury meets nature. Enjoy beautiful surroundings, exceptional hospitality, relaxing accommodation and memorable experiences. Your perfect holiday starts here.</p>
+      </section>
+
+      <section class="booking section" id="booking" aria-labelledby="booking-title">
+        <h2 id="booking-title">Plan Your Perfect Holiday</h2>
+        <form class="booking-form" id="booking-form">
+          <label for="full-name">Your full name</label>
+          <input id="full-name" name="name" autocomplete="name" required>
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="phone">Phone number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+
+          <label for="package">Holiday package</label>
+          <select id="package" name="package" required>
+            <option value="">Select a holiday package</option>
+            <option>Romantic Escape</option>
+            <option>Family Paradise</option>
+            <option>Luxury Getaway</option>
+          </select>
+
+          <label for="arrival-date">Arrival date</label>
+          <input id="arrival-date" name="arrival-date" type="date" required>
+
+          <label for="guests">Number of guests</label>
+          <input id="guests" name="guests" type="number" min="1" step="1" required>
+
+          <label for="requests">Special requests <span>(optional)</span></label>
+          <textarea id="requests" name="requests" rows="4"></textarea>
+
+          <button class="button" type="submit">Submit Enquiry</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <h2>SERENE ESCAPE RESORT</h2>
+      <p>Your Dream Holiday, Our Passion.</p>
+      <p>© 2026 Serene Escape Resort. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
