@@ -6,9 +6,9 @@ All website templates collection that I made
 
 List of available templates:
 
-| Name    | Description            |
-|---------|------------------------|
-| NovaFix | Phone repair shop site |
+| Name    | Description            | Folder              |
+|---------|------------------------|---------------------|
+| NovaFix | Phone repair shop site | `phone_repair_shop` |
 
 ## License
 
